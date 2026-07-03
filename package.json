@@ -1,0 +1,30 @@
+{
+  "name": "opencode-ai-usage-widget",
+  "version": "0.1.0",
+  "description": "OpenCode TUI widget for GitHub Copilot monthly cost and Codex rate limits.",
+  "type": "module",
+  "main": "src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./tui": "./src/tui.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check src/lib.js && node --check src/server.js && node --check src/tui.js"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.17.0",
+    "@opentui/solid": ">=0.4.0"
+  },
+  "keywords": [
+    "opencode",
+    "copilot",
+    "codex",
+    "tui",
+    "usage"
+  ],
+  "license": "MIT"
+}
